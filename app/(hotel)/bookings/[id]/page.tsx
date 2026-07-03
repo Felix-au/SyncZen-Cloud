@@ -334,6 +334,7 @@ export default function BookingDetailPage() {
                       <div class="field"><span class="label">Purpose of Travel</span><span class="val">${booking.purposeOfTravel || '—'}</span></div>
                       <div class="field"><span class="label">ID Document Number</span><span class="val">${booking.idProofNumber || '—'}</span></div>
                       <div class="field"><span class="label">Status</span><span class="val" style="text-transform: uppercase;">${booking.status.replace('_', ' ')}</span></div>
+                      <div class="field" style="grid-column: span 2;"><span class="label">Address</span><span class="val" style="text-align: right; word-break: break-word; max-width: 80%;">${booking.address || '—'}</span></div>
                     </div>
                     <div style="margin-top: 15px;">
                       <div style="font-size: 14px; color: #6b7280; font-weight: 600; margin-bottom: 6px;">Rooms:</div>
