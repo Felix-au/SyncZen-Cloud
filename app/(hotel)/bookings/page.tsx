@@ -12,7 +12,7 @@ interface Booking {
   checkOutTime?: string
   status: string
   nights: number
-  guests: Array<{ name: string; isPrimary: boolean }>
+  guests: Array<{ name: string; isPrimary: boolean; phone?: string }>
   roomIds: Array<{ roomNumber: string; roomType: string }>
   createdBy: { name: string }
 }
@@ -204,7 +204,14 @@ export default function BookingsPage() {
                   const rooms = (b.roomIds as any[]).map(r => r.roomNumber ?? r).join(', ')
                   return (
                     <tr key={b._id} onClick={() => router.push(`/bookings/${b._id}`)}>
-                      <td style={{ fontWeight: 600, color: 'var(--text-pri)' }}>{primary?.name}</td>
+                      <td style={{ fontWeight: 600, color: 'var(--text-pri)' }}>
+                        <div>{primary?.name}</div>
+                        {primary?.phone && (
+                          <div style={{ fontSize: 'var(--fs-xs)', color: 'var(--text-mute)', marginTop: 2, fontWeight: 400 }}>
+                            {primary.phone}
+                          </div>
+                        )}
+                      </td>
                       <td>{rooms}</td>
                       <td style={{ fontSize: 'var(--fs-xs)' }}>{new Date(b.checkInTime).toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', dateStyle: 'medium' })}</td>
                       <td style={{ fontSize: 'var(--fs-xs)' }}>
