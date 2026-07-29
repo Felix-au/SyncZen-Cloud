@@ -12,10 +12,14 @@ const inter = Inter({
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#111111' },
+  ],
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://synczen.cloud'),
+  metadataBase: new URL('https://synczen.felixau.in'),
   title: { default: 'SyncZen - Cloud Hotel Check-In & PMS', template: '%s | SyncZen' },
   description: 'Cloud hotel check-in and management platform — register hotels, manage rooms, and process guest check-ins from anywhere.',
   keywords: ['hotel management', 'check-in', 'hotel software', 'SyncZen', 'property management system', 'PMS', 'hotel booking'],
@@ -25,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://synczen.cloud',
+    url: 'https://synczen.felixau.in',
     title: 'SyncZen - Cloud Hotel Check-In & PMS',
     description: 'Cloud hotel check-in and management platform — register hotels, manage rooms, and process guest check-ins from anywhere.',
     siteName: 'SyncZen',

@@ -198,6 +198,28 @@ export default function LandingPage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "SyncZen Cloud",
+            "operatingSystem": "All",
+            "applicationCategory": "BusinessApplication",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "Modern Cloud Hotel Check-In and Property Management System. Features a 4-step check-in wizard, Cloudinary CDN integrations, and employee audit logging.",
+            "author": {
+              "@type": "Person",
+              "name": "Harshit Soni"
+            }
+          })
+        }}
+      />
       <AnimatePresence>
         {showLoader && (
           <motion.div
@@ -1281,7 +1303,7 @@ export default function LandingPage() {
                     <span className="lp-preview-dot amber" />
                     <span className="lp-preview-dot green" />
                     <span className="lp-preview-url" style={{ textOverflow: 'ellipsis', overflow: 'hidden', whiteSpace: 'nowrap' }}>
-                      synczen.cloud/dashboard
+                      synczen.felixau.in/dashboard
                     </span>
                   </div>
                   <div className="lp-preview-body" style={{ position: 'relative' }}>
