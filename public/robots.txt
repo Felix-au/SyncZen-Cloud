@@ -13,4 +13,4 @@ Disallow: /logs
 Disallow: /super
 Disallow: /api/
 
-Sitemap: https://synczen.cloud/sitemap.xml
+Sitemap: https://synczen.felixau.in/sitemap.xml
