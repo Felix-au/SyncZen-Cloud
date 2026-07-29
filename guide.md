@@ -9,27 +9,28 @@ SyncZen Cloud is a Next.js 15 App Router web application for hotel guest check-i
 
 ## Table of Contents
 
-- [How to Run](#how-to-run)
-  - [Prerequisites](#prerequisites)
-  - [Install and Run](#install-and-run)
-- [Pre-Seeding the Super Admin](#pre-seeding-the-super-admin)
-- [Cloudinary Setup](#cloudinary-setup)
-- [Usage Basics](#usage-basics)
-  - [Check-In Wizard Flow](#check-in-wizard-flow)
-  - [Checking Out Bookings](#checking-out-bookings)
-- [Directory Index Checklist](#directory-index-checklist)
+- [🚀 How to Run](#how-to-run)
+  - [📌 Prerequisites](#prerequisites)
+  - [💻 Install and Run](#install-and-run)
+- [🌱 Pre-Seeding the Super Admin](#pre-seeding-the-super-admin)
+- [☁️ Cloudinary Setup](#cloudinary-setup)
+- [📖 Usage Basics](#usage-basics)
+  - [🎙️ Check-In Wizard Flow](#check-in-wizard-flow)
+  - [🚪 Checking Out Bookings](#checking-out-bookings)
+- [📋 Directory Index Checklist](#directory-index-checklist)
+
 
 ---
 
-## How to Run
+## <a id="how-to-run"></a>🚀 How to Run
 
-### Prerequisites
+### <a id="prerequisites"></a>📌 Prerequisites
 * Windows 10/11 or macOS/Linux.
 * Node.js v18.0 or higher installed.
 * A running MongoDB instance (either local or a MongoDB Atlas URI).
 * A free Cloudinary account.
 
-### Install and Run
+### <a id="install-and-run"></a>💻 Install and Run
 
 ```bash
 # 1. Install project dependencies
@@ -64,7 +65,7 @@ npm run dev
 
 ---
 
-## Pre-Seeding the Super Admin
+## <a id="pre-seeding-the-super-admin"></a>🌱 Pre-Seeding the Super Admin
 
 Once the development server is running on `http://localhost:3000`, you must bootstrap the first system administrator account using the values configured under `SUPER_ADMIN_EMAIL` and `SUPER_ADMIN_PASSWORD`.
 
@@ -77,7 +78,7 @@ This endpoint is idempotent and will return `200 OK` (skipping creation) if a us
 
 ---
 
-## Cloudinary Setup
+## <a id="cloudinary-setup"></a>☁️ Cloudinary Setup
 
 To configure Cloudinary for photo uploads:
 1. Log in to your Cloudinary console.
@@ -87,9 +88,9 @@ To configure Cloudinary for photo uploads:
 
 ---
 
-## Usage Basics
+## <a id="usage-basics"></a>📖 Usage Basics
 
-### Check-In Wizard Flow
+### <a id="check-in-wizard-flow"></a>🎙️ Check-In Wizard Flow
 
 1. Go to the sidebar navigation and click **Check-In** (`/checkin`).
 2. **Step 1 (Guest Details):** Enter the primary guest name, phone, age, sex, and select a check-out date. The number of stay nights is calculated automatically.
@@ -100,7 +101,7 @@ To configure Cloudinary for photo uploads:
 4. **Step 3 (Select Room):** Select one or more available rooms. Adjust the nightly charge (default uses the room base price) and specify the payment mode (Cash or Online).
 5. **Step 4 (Confirm):** Review all data and click **Complete Check-In**. Rooms will be set to `occupied`.
 
-### Checking Out Bookings
+### <a id="checking-out-bookings"></a>🚪 Checking Out Bookings
 
 1. Go to **Bookings** (`/bookings`).
 2. Click any active booking row (status: `checked_in`) to open the Booking Details.
@@ -112,20 +113,20 @@ To configure Cloudinary for photo uploads:
 
 ---
 
-## Directory Index Checklist
+## <a id="directory-index-checklist"></a>📋 Directory Index Checklist
 
 | File / Folder | Role in Project |
 |---|---|
-| [`app/globals.css`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/app/globals.css) | Core style library; holds CSS variables, animations, and typography tokens. |
-| [`app/layout.tsx`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/app/layout.tsx) | Root application layout; defines fonts and context wrappers. |
-| [`middleware.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/middleware.ts) | Edge-compatible NextAuth middleware protecting all system routes. |
-| [`lib/auth.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/lib/auth.ts) | Node-compatible NextAuth configurations, credentials handler, and DB queries. |
-| [`lib/cloudinary.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/lib/cloudinary.ts) | Client for uploading files to the Cloudinary CDN. |
-| [`lib/mongodb.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/lib/mongodb.ts) | Connection singleton caching the Mongoose connection pool. |
-| [`lib/roles.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/lib/roles.ts) | Centralized role weight configuration helper. |
-| [`lib/models/Booking.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/lib/models/Booking.ts) | Mongoose schema describing a stay record and nested guest documents. |
-| [`app/(hotel)/checkin/page.tsx`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/app/(hotel)/checkin/page.tsx) | 4-step wizard UI page. |
-| [`app/(hotel)/bookings/[id]/page.tsx`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/app/(hotel)/bookings/[id]/page.tsx) | Booking details UI page; handles inline edits and PDF downloads. |
-| [`app/api/upload/route.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/app/api/upload/route.ts) | API route translating client base64 DataURIs into Cloudinary assets. |
-| [`app/api/seed/route.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/app/api/seed/route.ts) | Bootstrapping script for creating the Super Admin user. |
-| [`__tests__/roles.test.ts`](file:///c:/Users/Felix/Desktop/Hotel%20Sync%20Cloud/__tests__/roles.test.ts) | Jest tests verifying user permissions. |
+| [`app/globals.css`](./app/globals.css) | Core style library; holds CSS variables, animations, and typography tokens. |
+| [`app/layout.tsx`](./app/layout.tsx) | Root application layout; defines fonts and context wrappers. |
+| [`middleware.ts`](./middleware.ts) | Edge-compatible NextAuth middleware protecting all system routes. |
+| [`lib/auth.ts`](./lib/auth.ts) | Node-compatible NextAuth configurations, credentials handler, and DB queries. |
+| [`lib/cloudinary.ts`](./lib/cloudinary.ts) | Client for uploading files to the Cloudinary CDN. |
+| [`lib/mongodb.ts`](./lib/mongodb.ts) | Connection singleton caching the Mongoose connection pool. |
+| [`lib/roles.ts`](./lib/roles.ts) | Centralized role weight configuration helper. |
+| [`lib/models/Booking.ts`](./lib/models/Booking.ts) | Mongoose schema describing a stay record and nested guest documents. |
+| [`app/(hotel)/checkin/page.tsx`](./app/(hotel)/checkin/page.tsx) | 4-step wizard UI page. |
+| [`app/(hotel)/bookings/[id]/page.tsx`](./app/(hotel)/bookings/[id]/page.tsx) | Booking details UI page; handles inline edits and PDF downloads. |
+| [`app/api/upload/route.ts`](./app/api/upload/route.ts) | API route translating client base64 DataURIs into Cloudinary assets. |
+| [`app/api/seed/route.ts`](./app/api/seed/route.ts) | Bootstrapping script for creating the Super Admin user. |
+| [`__tests__/roles.test.ts`](./__tests__/roles.test.ts) | Jest tests verifying user permissions. |

@@ -21,22 +21,23 @@
 
 ## Table of Contents
 
-- [Overview](#overview)
-- [Why SyncZen Cloud](#why-synczen-cloud)
-- [Features](#features)
-- [Architecture](#architecture)
-- [Pipeline Flow and How It Works](#pipeline-flow-and-how-it-works)
-- [Visual UI Guides](#visual-ui-guides)
-- [Command Executor and Room Resolution](#command-executor-and-room-resolution)
-- [Quick Start](#quick-start)
-- [Project Structure and Key Components](#project-structure-and-key-components)
-- [Dependencies](#dependencies)
-- [Troubleshooting](#troubleshooting)
-- [Author](#author)
+- [🔍 Overview](#overview)
+- [❓ Why SyncZen Cloud](#why-synczen-cloud)
+- [✨ Features](#features)
+- [🏗️ Architecture](#architecture)
+- [🔄 Pipeline Flow and How It Works](#pipeline-flow-and-how-it-works)
+- [🎨 Visual UI Guides](#visual-ui-guides)
+- [⚙️ Command Executor and Room Resolution](#command-executor-and-room-resolution)
+- [⚡ Quick Start](#quick-start)
+- [📂 Project Structure and Key Components](#project-structure-and-key-components)
+- [📦 Dependencies](#dependencies)
+- [🛠️ Troubleshooting](#troubleshooting)
+- [👤 Author](#author)
+
 
 ---
 
-## Overview
+## <a id="overview"></a>🔍 Overview
 
 **SyncZen Cloud** (previously SyncStay Web) is a modern, cloud-based hotel check-in and property management platform. It acts as the web-based command center to manage hotel properties, coordinate rooms, track staff levels, and record guest bookings. With a custom-built 4-step wizard, users can check in guests, crop and upload guest photos, capture multi-document ID proofs, and dynamically calculate stays.
 
@@ -44,7 +45,7 @@ All uploads are routed securely to Cloudinary, ensuring instant CDN availability
 
 ---
 
-## Why SyncZen Cloud
+## <a id="why-synczen-cloud"></a>❓ Why SyncZen Cloud
 
 > **Traditional Property Management Systems (PMS) are clunky and localized. SyncZen Cloud brings responsive design, serverless scalability, and instant guest photo cropping to the browser.**
 
@@ -59,7 +60,7 @@ All uploads are routed securely to Cloudinary, ensuring instant CDN availability
 
 ---
 
-## Features
+## <a id="features"></a>✨ Features
 
 ### 🎙️ Interactive Check-In Wizard
 * **Step-by-Step Flow:** Clean linear wizard preventing out-of-order data submission.
@@ -73,7 +74,7 @@ All uploads are routed securely to Cloudinary, ensuring instant CDN availability
 * **Scoped Uploads:** Files are organized automatically under folder paths matching the hotel ID to facilitate audits.
 * **Auto-format & Quality:** Auto-compression speeds up page rendering on staff dashboards.
 
-### 🛡️ Weighted Role-Based Access Control
+### 🛡️ Weighted Role-Based Access Control 
 * **Super Admin:** Configured via environment variables; oversees all hotels and system-wide operations.
 * **Hotel Owner:** Complete control over their registered hotel, invite keys, employees, and settings.
 * **Manager:** Can add/edit rooms, adjust service/maintenance status, and manage staff members.
@@ -86,7 +87,7 @@ All uploads are routed securely to Cloudinary, ensuring instant CDN availability
 
 ---
 
-## Architecture
+## <a id="architecture"></a>🏗️ Architecture
 
 ```mermaid
 graph TD
@@ -157,7 +158,7 @@ graph TD
 
 ---
 
-## Pipeline Flow and How It Works
+## <a id="pipeline-flow-and-how-it-works"></a>🔄 Pipeline Flow and How It Works
 
 ### Check-In Workflow
 
@@ -204,7 +205,7 @@ Log Activity (Saves log entry for room allocations)
 
 ---
 
-## Visual UI Guides
+## <a id="visual-ui-guides"></a>🎨 Visual UI Guides
 
 The system features visual components styled using a customized glassmorphic design system:
 
@@ -220,7 +221,7 @@ The system features visual components styled using a customized glassmorphic des
 
 ---
 
-## Command Executor and Room Resolution
+## <a id="command-executor-and-room-resolution"></a>⚙️ Command Executor and Room Resolution
 
 When a guest check-in is submitted, rooms are processed via the reservation engine:
 
@@ -245,7 +246,7 @@ When a guest check-in is submitted, rooms are processed via the reservation engi
 
 ---
 
-## Quick Start
+## <a id="quick-start"></a>⚡ Quick Start
 
 ### Prerequisites
 * **Node.js:** v18.0 or higher
@@ -279,7 +280,7 @@ Open [http://localhost:3000](http://localhost:3000) to access the application.
 
 ---
 
-## Project Structure and Key Components
+## <a id="project-structure-and-key-components"></a>📂 Project Structure and Key Components
 
 ```
 Hotel Sync Cloud/
@@ -314,7 +315,7 @@ Hotel Sync Cloud/
 
 ---
 
-## Dependencies
+## <a id="dependencies"></a>📦 Dependencies
 
 | Package | Purpose |
 |---|---|
@@ -328,7 +329,7 @@ Hotel Sync Cloud/
 
 ---
 
-## Troubleshooting
+## <a id="troubleshooting"></a>🛠️ Troubleshooting
 
 ### Calendar does not open on clicking the date field
 * The input field uses modern browser APIs (`showPicker`). Ensure your desktop browser (Chrome, Edge, Firefox) is updated. 
@@ -341,12 +342,12 @@ Hotel Sync Cloud/
 
 ---
 
-## Author
+## <a id="author"></a>👤 Author
 
 **Felix-au** (Harshit Soni)
 
 * 🔗 GitHub: [github.com/Felix-au](https://github.com/Felix-au)
-* 📧 Email: [harshit.soni.23cse@bmu.edu.in](mailto:harshit.soni.23cse@bmu.edu.in)
+* 📧 Email: [felixaugum@gmail.com](mailto:felixaugum@gmail.com)
 
 ---
 
