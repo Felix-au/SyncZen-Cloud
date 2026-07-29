@@ -30,7 +30,7 @@ export async function POST(req: NextRequest) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: "SyncZen <synczen@felix-au.me>",
+        from: "SyncZen <synczen@felixau.in>",
         to: "felixaugum@gmail.com",
         reply_to: email,
         subject: `SyncZen: New Inquiry from ${name}`,
@@ -80,8 +80,9 @@ export async function POST(req: NextRequest) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: "SyncZen Support <synczen@felix-au.me>",
+        from: "SyncZen Support <synczen@felixau.in>",
         to: email,
+        reply_to: "SyncZen Support <synczen@felixau.in>",
         subject: "We received your message - SyncZen Support",
         html: `
           <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f8fafc; padding: 40px 20px; color: #1e293b;">
